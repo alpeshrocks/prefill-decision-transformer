@@ -1,0 +1,4 @@
+{"max_prob_drift": 0.3116212487220764, "mean_prob_drift": 0.09773611505826314, "method": "naive_concat_sft", "n_examples": 120, "n_permutations_per_example": 5, "order_flip_rate": 0.25666666666666665, "seed": 42}
+{"max_prob_drift": 2.682209014892578e-07, "mean_prob_drift": 4.203776673724254e-08, "method": "prefill_sft", "n_examples": 120, "n_permutations_per_example": 5, "order_flip_rate": 0.0, "seed": 42}
+{"max_prob_drift": 0.25044867396354675, "mean_prob_drift": 0.0892650837575396, "method": "naive_concat_sft", "n_examples": 120, "n_permutations_per_example": 5, "order_flip_rate": 0.38, "seed": 137}
+{"max_prob_drift": 2.980232238769531e-07, "mean_prob_drift": 4.50542817513148e-08, "method": "prefill_sft", "n_examples": 120, "n_permutations_per_example": 5, "order_flip_rate": 0.0, "seed": 137}
